@@ -1,4 +1,21 @@
 {
+  "framing": "rho-specific instance of the known s=0 phase-space singularity problem (Wilson et al., Phys. Rev. D 92, 094502 (2015), arXiv:1507.02599; JPAC / Mikhasenko et al., Phys. Rev. D 98, 096021 (2018), arXiv:1810.00016, Appendix A); not a new universal theorem.",
+  "is_new_universal_theorem": false,
+  "prior_literature": [
+    {
+      "arxiv": "1507.02599",
+      "citation": "D. J. Wilson, R. A. Briceno, J. J. Dudek, R. G. Edwards, and C. E. Thomas, Phys. Rev. D 92, 094502 (2015)",
+      "relevance": "Notes simple phase space I_i(s) = -i rho_i(s) has a kinematic singularity at s=0 and adopts Chew-Mandelstam I(s) to avoid the s=0 pseudothreshold branch point."
+    },
+    {
+      "arxiv": "1810.00016",
+      "citation": "JPAC Collaboration, M. Mikhasenko et al., Phys. Rev. D 98, 096021 (2018)",
+      "relevance": "Appendix A attributes the spurious Breit-Wigner pole to the 1/s phase-space singularity and studies twice-subtracted dispersive amplitudes."
+    }
+  ],
+  "cm_gs_removes_physical_sheet_pole": false,
+  "cm_gs_moves_pole_to_deep_euclidean_landau_ghost": true,
+  "cm_gs_part2_statement": "Matching once-subtracted Chew-Mandelstam (CM) or twice-subtracted Gounaris-Sakurai (GS) to the same complex Sheet-II pole yields the identical amplitude D_CM(s) = D_GS(s) = alpha - beta*s - k^2*I_S(s), which eliminates the s=0 branch point and stays strictly positive on [0, 4*mpi^2) (local keyhole winding = 0 at R = 20*mR^2), but is real for s < 0, strictly concave on (-inf, 4*mpi^2), and diverges as -(|s|/(128*pi^2))*ln(|s|/mpi^2) -> -inf as s -> -inf, producing a unique deep Euclidean Sheet-I Landau ghost pole s_L < 0 (global keyhole winding = +1 at R = 2*|s_L| and 100*|s_L|).",
   "cm_im_check_diff": 2.3797379704350774e-54,
   "cm_cut_continuity_diff": 4.551761861048912e-53,
   "C13_2501_BWI": {
@@ -33,7 +50,8 @@
         "[0.0496857093871916758 +/- 4.54e-20]"
       ],
       "ghost_sqrt_s_asymp": 0.05050041955950375,
-      "ghost_asymp_rel_err": 0.01639727362979129
+      "ghost_asymp_rel_err": 0.01639727362979129,
+      "subthreshold_circle_winding": 1.0
     },
     "cm_matched_same_pole": {
       "m_CM": 0.46869171476877497,
@@ -41,19 +59,49 @@
       "gK_CM": 9.572210551369102,
       "alpha": 0.0023974528078486925,
       "beta": 0.010913788024104218,
+      "alpha_bracket": [
+        "[0.00239745280784869231 +/- 4.79e-21]",
+        "[0.00239745280784869231 +/- 4.79e-21]"
+      ],
+      "beta_bracket": [
+        "[0.0109137880241042172 +/- 2.64e-20]",
+        "[0.0109137880241042172 +/- 2.64e-20]"
+      ],
       "pole_res_ub": 2.721911808604454e-102,
       "abs_c_over_k": 9.29791530029238,
       "rel_shift_vs_bw1_pct": -0.06487463432670978,
       "sheetI_D_0": 0.0023974528078486925,
       "sheetI_D_min_subthr": 0.0009364511810318952,
-      "sheetI_keyhole_winding": 0.0
+      "sheetI_local_keyhole_R_over_mR2": 20.0,
+      "sheetI_local_keyhole_winding": 0.0,
+      "sheetI_global_keyhole_R_over_abs_sL": 2.0,
+      "sheetI_global_keyhole_winding": 1.0,
+      "sheetI_far_keyhole_R_over_abs_sL": 100.0,
+      "sheetI_far_keyhole_winding": 1.0,
+      "landau_ghost_s_bracket": [
+        "[-240483.33447760337019 +/- 1.57e-15]",
+        "[-240483.33447760337019 +/- 1.57e-15]"
+      ],
+      "landau_ghost_sqrt_neg_s_bracket": [
+        "[490.39100162788812146 +/- 2.37e-19]",
+        "[490.39100162788812146 +/- 2.37e-19]"
+      ],
+      "landau_ghost_sqrt_neg_s_GeV": 848.6133084851587,
+      "landau_ghost_res_ub": 1.72189956229121e-92,
+      "landau_ghost_asymp_abs_s": 240483.27543975445,
+      "landau_ghost_asymp_ratio": 1.0000002454966934,
+      "concavity_d2I_cm_positive_on_checked_grid": true
     },
     "gs_matched_same_pole": {
       "m_GS": 0.46167385529427907,
       "g_GS": 5.7596751024183215,
+      "alpha_GS": 0.002409383089240301,
+      "beta_GS": 0.0113040819092461,
       "abs_c_over_k": 9.29791530029238,
       "rel_shift_vs_bw1_pct": -0.06487463432670978,
-      "sheetI_D_min_subthr": 0.0009364511810318952
+      "sheetI_D_min_subthr": 0.0009364511810318952,
+      "gs_minus_cm_at_sL_ub": 1.9553681513463856e-92,
+      "landau_ghost_sqrt_neg_s_GeV": 848.6133084851587
     },
     "window_comparison": [
       {
@@ -96,7 +144,13 @@
   },
   "C13_2501_BWI_ghost_MeV": 85.98027714115995,
   "C13_1807_BWII": {
-    "r02": "9.607772941998",
+    "inputs": {
+      "mR": "4.602707189705e-01",
+      "g": "5.771118127385e+00",
+      "r02": "9.607772941998e+00",
+      "mpi": "0.18295"
+    },
+    "r02": "9.607772941998e+00",
     "sqrt_s_rho": [
       "0.4586782521767097",
       "-0.01112487451793229"
@@ -142,7 +196,8 @@
         "[8.46315621017328568 +/- 2.64e-18]"
       ],
       "ghost_sqrt_s_asymp": 8.473828897217262,
-      "ghost_asymp_rel_err": 0.0012610764564579293
+      "ghost_asymp_rel_err": 0.0012610764564579293,
+      "subthreshold_circle_winding": 1.0
     },
     "cm_matched_same_pole": {
       "m_CM": 750.8291650983492,
@@ -150,19 +205,49 @@
       "gK_CM": 9.004304645425595,
       "alpha": 6953.1549471735,
       "beta": 0.012333877752907497,
+      "alpha_bracket": [
+        "[6953.15494717349953 +/- 2.54e-15]",
+        "[6953.15494717349953 +/- 2.54e-15]"
+      ],
+      "beta_bracket": [
+        "[0.0123338777529074967 +/- 9.50e-21]",
+        "[0.0123338777529074967 +/- 9.50e-21]"
+      ],
       "pole_res_ub": 6.279933615648779e-96,
       "abs_c_over_k": 9.560926808758301,
       "rel_shift_vs_bw1_pct": -0.13453642627911255,
       "sheetI_D_0": 6953.1549471735,
       "sheetI_D_min_subthr": 5992.212682129243,
-      "sheetI_keyhole_winding": 0.0
+      "sheetI_local_keyhole_R_over_mR2": 20.0,
+      "sheetI_local_keyhole_winding": -0.0,
+      "sheetI_global_keyhole_R_over_abs_sL": 2.0,
+      "sheetI_global_keyhole_winding": 1.0,
+      "sheetI_far_keyhole_R_over_abs_sL": 100.0,
+      "sheetI_far_keyhole_winding": 1.0,
+      "landau_ghost_s_bracket": [
+        "[-841666345970.89523569 +/- 1.30e-9]",
+        "[-841666345970.89523569 +/- 1.30e-9]"
+      ],
+      "landau_ghost_sqrt_neg_s_bracket": [
+        "[917423.75485426320832 +/- 2.77e-16]",
+        "[917423.75485426320832 +/- 2.77e-16]"
+      ],
+      "landau_ghost_sqrt_neg_s_GeV": 917.4237548542632,
+      "landau_ghost_res_ub": 5.476595188002416e-85,
+      "landau_ghost_asymp_abs_s": 841659500049.5205,
+      "landau_ghost_asymp_ratio": 1.000008133837228,
+      "concavity_d2I_cm_positive_on_checked_grid": true
     },
     "gs_matched_same_pole": {
       "m_GS": 775.8921039209221,
       "g_GS": 5.952065748915202,
+      "alpha_GS": 6372.333432056459,
+      "beta_GS": 0.010585121023173296,
       "abs_c_over_k": 9.560926808758301,
       "rel_shift_vs_bw1_pct": -0.13453642627911255,
-      "sheetI_D_min_subthr": 5992.212682129243
+      "sheetI_D_min_subthr": 5992.212682129243,
+      "gs_minus_cm_at_sL_ub": 6.169782532260635e-85,
+      "landau_ghost_sqrt_neg_s_GeV": 917.4237548542632
     },
     "window_comparison": [
       {
