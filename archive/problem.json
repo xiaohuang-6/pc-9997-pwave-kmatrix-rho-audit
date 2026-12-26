@@ -1,0 +1,101 @@
+{
+  "id": "PC-009997",
+  "no": 9997,
+  "title": "Physical-mass B→ρ semileptonic form factors",
+  "summary": "Compute from lattice QCD the form factors for B meson decay to a rho meson and leptons, treating the rho as unstable.",
+  "statement": "Determine from lattice QCD the vector and axial-vector form factors governing B→ρℓν in the Standard Model at the physical quark masses, with controlled uncertainties for an independent extraction of the magnitude of the CKM element Vub. Here ℓ is a charged lepton and q² is the invariant mass squared of the lepton–neutrino pair. The ρ(770) is an unstable spin-one resonance of two pions in a P wave, so the weak-current amplitudes must describe B→ππℓν in the ρ region. Determine their absolute normalization and momentum dependence in the recoil region accessible to lattice simulations and obtain the B→ρ resonance form factors by continuation to the ρ pole in dipion invariant mass. Control the effects of the quark-mass extrapolation, lattice spacing and finite volume so the result can be used with measured spectra, including in joint fits with large-recoil QCD inputs.",
+  "field": "high_energy",
+  "sub": "beyond-the-standard-model",
+  "also": [
+    "nuclear"
+  ],
+  "tags": [
+    "lattice QCD",
+    "semileptonic B decays",
+    "CKM matrix",
+    "two-hadron final states",
+    "resonance form factors"
+  ],
+  "type": "computational_prediction",
+  "status": "partially_resolved",
+  "recently_solved": false,
+  "year": 2020,
+  "evidence": "E3",
+  "tier": "research_frontier",
+  "checked": "2026-12-13",
+  "sources": [
+    {
+      "venue": "Physical Review Letters",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2501.00903",
+      "role": "posed"
+    },
+    {
+      "title": "Challenges in semileptonic $${\\varvec{B}}$$ decays",
+      "venue": "The European Physical Journal C",
+      "year": 2020,
+      "url": "https://doi.org/10.1140/epjc/s10052-020-08490-x",
+      "role": "posed"
+    },
+    {
+      "venue": "Physical Review Letters",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2501.00903",
+      "role": "progress"
+    },
+    {
+      "title": "QCD analysis of $B \\to ππ$ form factors and the $\\vert V_{ub} \\vert$ extraction from $B_{l4}$ decays",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2502.07333",
+      "role": "progress"
+    },
+    {
+      "title": "Unitarity bounds and form-factor predictions for $B$-meson decays",
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.26213",
+      "role": "restated as open"
+    },
+    {
+      "year": 2026,
+      "url": "https://ccwww.kek.jp/pdg/2026/reviews/rpp2026-rev-lattice-qcd.pdf",
+      "role": "restated as open"
+    },
+    {
+      "title": "J1-70036 $B\\to\\rho\\ell\\bar{\\nu}$ form factors from lattice QCD • FMF",
+      "year": 2026,
+      "url": "https://www.fmf.uni-lj.si/en/research/national-projects/j1-70036/",
+      "role": "restated as open"
+    },
+    {
+      "title": "Status and prospects for $\\mid V_{ub} \\mid$ measurements at LHCb",
+      "venue": "Proceedings of Science, PoS(LHCP2026)085",
+      "year": 2026,
+      "url": "https://doi.org/10.22323/1.541.0085",
+      "role": "survey"
+    }
+  ],
+  "verification": "expert",
+  "still_open": "Determine from lattice QCD the vector and axial-vector form factors governing B→ρℓν in the Standard Model at the physical quark masses, with controlled uncertainties for an independent extraction of the magnitude of the CKM element Vub.",
+  "still_open_source": {
+    "url": "https://arxiv.org/abs/2605.26213",
+    "locator": "§5.2, b→u analysis, B→ρ discussion"
+  },
+  "settled": [
+    {
+      "text": "Gives preliminary vector form factors for a B-to-dipion transition on the heavier-pion ensemble.",
+      "url": "https://arxiv.org/abs/2212.08833",
+      "locator": ""
+    },
+    {
+      "text": "Calculates the vector and axial amplitudes and extracts the resonance pole form factors at one heavier pion mass.",
+      "url": "https://arxiv.org/abs/2501.00903",
+      "locator": "Conclusions, p. 5 of the journal version"
+    },
+    {
+      "text": "Computes physical dipion form factors using two-pion light-cone amplitudes, includes twist-three terms and extracts |Vub| in the rho region at low q². The paper identifies a complete large-q² lattice calculation as a route to reducing present uncertainties.",
+      "url": "https://arxiv.org/abs/2502.07333",
+      "locator": "Numerical results, paragraph preceding Table 1 and extraction below Table 1"
+    }
+  ]
+}

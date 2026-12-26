@@ -1,0 +1,8 @@
+PASS Check 1: archive SHA-256 manifest (7 files, compressed + raw)
+PASS Check 2: ISO C++17 build (-Werror), 4 exact spot checks, PRNG/bug replay on archive shard 0 row 0
+PASS Check 3: exact 576,000-pole bipartite accounting & 208,982-root sheet confusion matrix
+PASS Check 4: Theorem 1 (7 exact Arb-certified models, Sheet-I cubic ghost bracket, asymptotic law)
+PASS Check 5: Theorem 2 (BW I, BW II, CM==GS invariance, Sheet-I ghost brackets, keyhole winding=0)
+PASS Check 6: Theorem 3 (2501.00903 constraint/endpoint/obstruction + 2611.21112 84-model AIC + 7 typos)
+PASS Check 7: summary.json consistency
+SUMMARY_JSON {"arch_dup_same_z": 4270, "arch_sheet_right": 100313, "arch_sheet_wrong": 108669, "arch_unique_poles_found": 204712, "archived_rows": 48000, "c13_bw1_ghost_MeV": "85.98", "c13_bw1_ghost_a_sqrts": "0.04968571", "c13_bw2_ghost_MeV": "144.11", "c13_cm_ck_shift_pct": "-0.0649", "claim_type": "partial_result", "exact_poles": 576000, "max_abs_z": "-1793856.317726", "missed_ge_r4": 140677, "missed_in_r4": 230611, "p2501_R0_swing_pct": "50.56", "p2501_q2_0_zscore": "2.4243", "p2501_q2_sminus_zscore": "4.4957", "p2611_84_ghost_C13": "84/84", "p2611_84_ghost_C13_MeV": "79.649", "p2611_84_ghost_phys": "84/84", "p2611_84_ghost_phys_MeV": "8.899", "p2611_aic_ck_ratio": "1.0802", "phys_cm_ck_shift_pct": "-0.1345", "phys_pdg_ghost_MeV": "8.463156", "problem": "PC-009997", "rows_miss_in_r4": 45896, "rows_with_I_complex": 32292, "sf_max_rel_br_res": "4.858e-19", "sf_max_rel_det_res": "3.890e-20", "sheet_I_bound": 31456, "sheet_I_complex": 64584, "upstream_typos": 7}
